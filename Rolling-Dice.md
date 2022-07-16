@@ -24,7 +24,7 @@ Dice pools can consist of any number of dice in the format of <count><dice-type>
 * cd (Chaos dice): Rolls negative numbers, the top 2 chaos dice are kept and added to the result, lowering it. 
 * \+ (flat bonus): Adds a flat bonus to your roll.
 * \- (flat penalty): Adds a flat penalty to your roll.
-### Example
+### Example usage
 ~r 3d12 pd12 kd12 cd6 +1
 # Results
 The bot will output an embed with the dice pool that you rolled with, the dice that have been kept and dropped, and the output will have buttons that you can click on to enhance the result, reroll the result, or dismiss the buttons to lock in your result. The buttons to enhance the result only show up if there are no plot dice or enhanced dice in your dice roll, and the reroll button only shows up when the roll is originally made. The embed sent by clicking the reroll button do not have a reroll button.
