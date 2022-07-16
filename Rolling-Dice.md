@@ -4,7 +4,7 @@ The `~roll` and `~test` commands allow you to roll a pool of dice, and by defaul
 ## Shortcuts
 * `~r <dice-pool>`
 * `~r2 <dice-pool>`
-## Variations
+### Variations
 * `~r1 <dice-pool>` / `~roll1 <dice-pool>`: Keeps one dice
 * `~r3 <dice-pool>` / `~roll2 <dice-pool>`: Keeps three dice
 * `~r4 <dice-pool>` / `~roll3 <dice-pool>`: Keeps four dice
